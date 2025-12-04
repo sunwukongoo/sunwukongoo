@@ -21,11 +21,8 @@
 • **机器学习系统工程师**（MLOps平台、自动化训练与部署、监控与诊断）  
   *Machine Learning System Engineers (MLOps platforms, automated training & deployment, monitoring & diagnostics)*
 
----
-
 📞 **其他与AI、大模型（LLM）或AGI相关的职位，也欢迎来咨询！**  
 *Any other position related to AI, LLM or AGI, feel free to reach out anytime!*
-
 
 ---
 
