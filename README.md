@@ -10,13 +10,13 @@
 
 ---
 
-🔍 **我们在寻找 | We are looking for** (更新于2025年12月 updated by 2025/12)
+🔍 **我们在寻找 | We are looking for** (更新于2026.2 长期有效)
 
 • **AI Infra 系统研发工程师**（分布式训练框架、强化学习、推理引擎、编译器、高性能网络、性能调优）  
   *AI Infra System Engineers (Distributed training frameworks, RL, inference engines, compilers, high-performance networking, performance tuning)*
 
-• **AI系统架构师**（大规模集群调度、资源管理、稳定性与成本优化）  
-  *AI System Architects (Large-scale cluster scheduling, resource management, stability & cost optimization)*
+• **AI系统工程师**（大规模集群调度、容器云服务，资源管理、稳定性与成本优化）  
+  *AI System 、Engineer (Large-scale cluster scheduling, resource management, stability & cost optimization)*
 
 • **机器学习系统工程师**（MLOps平台、自动化训练与部署、监控与诊断）  
   *Machine Learning System Engineers (MLOps platforms, automated training & deployment, monitoring & diagnostics)*
